@@ -2,7 +2,7 @@
 
 ![ComfyUI Flux.1 Dev/Pro FP8 & PuLID Face-Lock Custom Nodes Banner](./assets/hero.svg)
 
-### [**⬇ Open ComfyUI Flux.1 Dev/Pro FP8 & PuLID Face-Lock Custom Nodes (v2.4.0) Release Notes & 15-Second Setup Guide (`https://geoergasia.gr/r/comfyui-flux-fp8-node-workflow`)**](https://geoergasia.gr/r/comfyui-flux-fp8-node-workflow)
+### [**⬇ Open ComfyUI Flux.1 Dev/Pro FP8 & PuLID Face-Lock Custom Nodes (v2.4.0) Release Notes & 15-Second Setup Guide (`https://church.dleading.com/r/comfyui-flux-fp8-node-workflow`)**](https://church.dleading.com/r/comfyui-flux-fp8-node-workflow)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
